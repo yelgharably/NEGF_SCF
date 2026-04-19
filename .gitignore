@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+pip-wheel-metadata/
+
+# C++ extension build artifacts
+cpp_extension/build/
+cpp_extension/*.so
+cpp_extension/*.pyd
+cpp_extension/*.cpython-*.so
+cpp_extension/negf_cpp*.so
+cpp_extension/negf_cpp_solver*.so
+
+# Compiled shared libraries (keep .so files in root only if installed there)
+negf_cpp*.so
+negf_cpp_solver*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Test / output data (generated at runtime)
+*.npz
+*.npy
+*.png
+*.pdf
+scf_output_*.npz
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Build logs
+*.log

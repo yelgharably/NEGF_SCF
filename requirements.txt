@@ -1,0 +1,9 @@
+numpy>=1.21
+scipy>=1.7
+
+# Optional: C++ extension build dependencies
+# pybind11>=2.9         # to compile cpp_extension/
+# eigen (system package, not pip — see cpp_extension/README.md)
+
+# Optional: testing
+# pytest>=7.0
